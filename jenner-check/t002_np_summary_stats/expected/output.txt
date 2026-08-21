@@ -1,0 +1,272 @@
+
+  Obs  Reg  Type                               ParkName  DayVisits  TentCampers  RVCampers
+    1  A    NM    Cape Krusenstern National Monument         15000            0          0
+    2  A    np    Kenai Fjords National Park                346534         1514          0
+    3  A    NP    Kobuk Valley National Park                 15500            0          0
+    4  IM   NM    Aztec Ruins National Monument              57692            0          0
+    5  IM   NP    Arches National Park                     1585718        28046      18658
+    6  IM   np    Bryce Canyon National Park               2365110        38192      62768
+    7  IM   NP    Canyonlands National Park                 776218        13513       8288
+    8  NC   NM    Booker T Washington National Monument      22422            0          0
+    9  NC   NP    Great Smoky Mountains National Park     11312785       141634      24845
+   10  NE   NP    Acadia National Park                     3303393         3690          0
+   11  PW   NP    Haleakala National Park                  1171840         3186          0
+   12  PW   NP    Hawaii Volcanoes National Park           1610354         6289          0
+   13  SE   NP    Everglades National Park                  636817         4879       6923
+   14  SE   NP    Biscayne National Park                    706373            0          0
+   15  SE   NM    Fort Matanzas National Monument            22646            0          0
+
+                                                  The MEANS Procedure
+
+ Variable           N                Mean             Std Dev           Minimum              Maximum
+ ---------------------------------------------------------------------------------------------------
+ DayVisits         15     1596560.1333333     2858109.3883962     15000.0000000     11312785.0000000
+ TentCampers       15       16062.8666667       36554.4387335         0.0000000       141634.0000000
+ RVCampers         15        8098.8000000       16983.1371500         0.0000000        62768.0000000
+ ---------------------------------------------------------------------------------------------------
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  DayVisits
+
+                                                        Moments
+
+N                                 15    Sum Weights                       15
+Mean                  1596560.133333    Sum Observations      23948402.000000
+Std Deviation         2858109.388396    Variance              8168789276038.267578
+Skewness                    3.174110    Kurtosis                   10.979489
+Uncorrected SS        152598113754776.000000    Corrected SS          114363049864535.750000
+Coeff Variation           179.016708    Std Error Mean         737960.670860
+
+                 Basic Statistical Measures                  
+
+Location                  Variability                        
+--------  --------------  -------------  --------------------
+Mean      1596560.133333  Std Deviation        2858109.388396
+Median     706373.000000  Variance       8168789276038.267578
+Mode                   .  Range               11297785.000000
+
+ Quantiles (Definition 5)  
+
+Quantile           Estimate
+----------  ---------------
+0% Min         15000.000000
+1%             15000.000000
+5%             15000.000000
+10%            15500.000000
+25% Q1         22646.000000
+50% Median    706373.000000
+75% Q3       1610354.000000
+90%          3303393.000000
+95%         11312785.000000
+99%         11312785.000000
+100% Max    11312785.000000
+
+              Extreme Observations               
+
+        Lowest                   Highest
+       Value       Obs            Value       Obs
+------------  --------  ---------------  --------
+15000.000000         1   1585718.000000         5
+15500.000000         3   1610354.000000        12
+22422.000000         8   2365110.000000         6
+22646.000000        15   3303393.000000        10
+57692.000000         4  11312785.000000         9
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  2.163476    Pr > |t|    0.0483
+                                    Sign           M       7.5    Pr >= |M|   <.0001
+                                    Signed Rank    S        60    Pr >= |S|   <.0001
+
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  TentCampers
+
+                                                        Moments
+
+N                                 15    Sum Weights                       15
+Mean                    16062.866667    Sum Observations       240943.000000
+Std Deviation           36554.438734    Variance              1336226991.123809
+Skewness                    3.304213    Kurtosis                   11.581123
+Uncorrected SS        22577413159.000000    Corrected SS          18707177875.733330
+Coeff Variation           227.571077    Std Error Mean           9438.315496
+
+               Basic Statistical Measures               
+
+Location                Variability                     
+--------  ------------  -------------  -----------------
+Mean      16062.866667  Std Deviation       36554.438734
+Median     3186.000000  Variance       1336226991.123809
+Mode          0.000000  Range              141634.000000
+
+Quantiles (Definition 5) 
+
+Quantile         Estimate
+----------  -------------
+0% Min           0.000000
+1%               0.000000
+5%               0.000000
+10%              0.000000
+25% Q1           0.000000
+50% Median    3186.000000
+75% Q3       13513.000000
+90%          38192.000000
+95%         141634.000000
+99%         141634.000000
+100% Max    141634.000000
+
+           Extreme Observations            
+
+      Lowest                Highest
+   Value       Obs          Value       Obs
+--------  --------  -------------  --------
+0.000000         1    6289.000000        12
+0.000000         3   13513.000000         7
+0.000000         4   28046.000000         5
+0.000000         8   38192.000000         6
+0.000000        14  141634.000000         9
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  1.701879    Pr > |t|    0.1109
+                                    Sign           M       4.5    Pr >= |M|   0.0039
+                                    Signed Rank    S      22.5    Pr >= |S|   0.0039
+
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  RVCampers
+
+                                                        Moments
+
+N                                 15    Sum Weights                       15
+Mean                     8098.800000    Sum Observations       121482.000000
+Std Deviation           16983.137150    Variance              288426947.457143
+Skewness                    2.758544    Kurtosis                    8.207250
+Uncorrected SS        5021835686.000000    Corrected SS          4037977264.400000
+Coeff Variation           209.699426    Std Error Mean           4385.027157
+
+              Basic Statistical Measures              
+
+Location               Variability                    
+--------  -----------  -------------  ----------------
+Mean      8098.800000  Std Deviation      16983.137150
+Median       0.000000  Variance       288426947.457143
+Mode         0.000000  Range              62768.000000
+
+Quantiles (Definition 5)
+
+Quantile        Estimate
+----------  ------------
+0% Min          0.000000
+1%              0.000000
+5%              0.000000
+10%             0.000000
+25% Q1          0.000000
+50% Median      0.000000
+75% Q3       8288.000000
+90%         24845.000000
+95%         62768.000000
+99%         62768.000000
+100% Max    62768.000000
+
+           Extreme Observations           
+
+      Lowest               Highest
+   Value       Obs         Value       Obs
+--------  --------  ------------  --------
+0.000000         1   6923.000000        13
+0.000000         2   8288.000000         7
+0.000000         3  18658.000000         5
+0.000000         4  24845.000000         9
+0.000000         8  62768.000000         6
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  1.846921    Pr > |t|    0.0860
+                                    Sign           M       2.5    Pr >= |M|   0.0625
+                                    Signed Rank    S       7.5    Pr >= |S|   0.0625
+
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  Acres
+
+                                                        Moments
+
+N                                 15    Sum Weights                       15
+Mean                   390174.453333    Sum Observations      5852616.800000
+Std Deviation          550784.475446    Variance              303363538392.797485
+Skewness                    1.777612    Kurtosis                    2.355063
+Uncorrected SS        6530631098008.648438    Corrected SS          4247089537499.165039
+Coeff Variation           141.163644    Std Error Mean         142211.940050
+
+                Basic Statistical Measures                 
+
+Location                 Variability                       
+--------  -------------  -------------  -------------------
+Mean      390174.453333  Std Deviation        550784.475446
+Median    172924.070000  Variance       303363538392.797485
+Mode                  .  Range               1750492.050000
+
+ Quantiles (Definition 5) 
+
+Quantile          Estimate
+----------  --------------
+0% Min          224.110000
+1%              224.110000
+5%              224.110000
+10%             298.150000
+25% Q1        33265.160000
+50% Median   172924.070000
+75% Q3       649096.150000
+90%         1508537.900000
+95%         1750716.160000
+99%         1750716.160000
+100% Max    1750716.160000
+
+              Extreme Observations              
+
+        Lowest                  Highest
+       Value       Obs           Value       Obs
+------------  --------  --------------  --------
+  224.110000         8   337597.830000         7
+  298.150000        15   649096.150000         1
+  318.400000         4   669650.050000         2
+33265.160000        11  1508537.900000        13
+35835.080000         6  1750716.160000         3
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  2.743612    Pr > |t|    0.0158
+                                    Sign           M       7.5    Pr >= |M|   <.0001
+                                    Signed Rank    S        60    Pr >= |S|   <.0001
+
+                                                   The FREQ Procedure
+
+                                 Cumulative    Cumulative
+Reg    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------
+A              3     20.00            3        20.00
+IM             4     26.67            7        46.67
+NC             2     13.33            9        60.00
+NE             1      6.67           10        66.67
+PW             2     13.33           12        80.00
+SE             3     20.00           15       100.00
+
+                                  Cumulative    Cumulative
+Type    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------
+NM              4     26.67            4        26.67
+NP              9     60.00           13        86.67
+np              2     13.33           15       100.00

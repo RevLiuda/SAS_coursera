@@ -1,0 +1,25 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA ds1
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote ds1 (15 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=ds1
+
+NOTE: Read 15 rows from ds1.
+NOTE: Wrote ds2 (15 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SQL 
+
+NOTE: Table ds3 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=ds2
+
+NOTE: PROC PRINT completed: 15 observations printed, 2 variables
+NOTE: PROC PRINT data=ds3
+
+NOTE: PROC PRINT completed: 1 observations printed, 2 variables
