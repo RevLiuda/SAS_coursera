@@ -1,0 +1,21 @@
+
+  Obs       Acres                               ParkName
+    1  1750716.16  Kobuk Valley National Park
+    2   1508537.9  Everglades National Park
+    3   669650.05  Kenai Fjords National Park
+    4   649096.15  Cape Krusenstern National Monument
+    5   337597.83  Canyonlands National Park
+    6   325605.24  Hawaii Volcanoes National Park
+    7   244479.39  Great Smoky Mountains National Park
+    8   172924.07  Biscayne National Park
+    9    76678.98  Arches National Park
+   10    47390.13  Acadia National Park
+   11    35835.08  Bryce Canyon National Park
+   12    33265.16  Haleakala National Park
+   13       318.4  Aztec Ruins National Monument
+   14      298.15  Fort Matanzas National Monument
+   15      224.11  Booker T Washington National Monument
+
+  Obs       Acres                    ParkName
+    1  1750716.16  Kobuk Valley National Park
+

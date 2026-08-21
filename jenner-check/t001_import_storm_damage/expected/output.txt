@@ -1,0 +1,32 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: storm_damage_import
+Observations:  10
+Variables:     4
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  -----
+  1  Cost       Num      8          
+  2  Date       Num      8  DATE9.  
+  3  Event     Char     22          
+  4  Summary   Char    200          
+
+-------------------------------------------------------------------------------
+
+
+  Obs              Event                                                                                                                                                          Summary       Date          Cost
+    1  Hurricane Hugo     Category 4 hurricane devastates South and North Carolina with ~20 foot storm surge and severe wind damage after hitting Puerto Rico and the U.S. Virgin Islands  21SEP1989   18400000000
+    2  Hurricane Charley  Category 4 hurricane makes landfall in southwest Florida, resulting in major wind and some storm surge damage in FL, along with some damage in SC and NC.        13AUG2004   21300000000
+    3  Hurricane Frances  Category 2 hurricane makes landfall in east-central Florida, causing significant wind, storm surge, and flooding damage in FL, GA, SC, NC, and NY.               03SEP2004   13000000000
+    4  Hurricane Wilma    Category 3 hurricane hits SW Florida resulting in strong damaging winds and major flooding across southeastern Florida.                                          24OCT2005   24500000000
+    5  Hurricane Andrew   Category 5 hurricane hits Florida and later impacts Louisiana as a category 3, destroying over 125,000 homes.                                                    23AUG1992   48300000000
+    6  Hurricane Sandy    Extensive damage across several northeastern states due to high wind and coastal storm surge, particularly NY and NJ.                                            30OCT2012   70900000000
+    7  Hurricane Katrina  Category 3 hurricane impacts the Gulf Coast, resulting in severe storm surge damage and the failure of parts of the New Orleans levee system.                    25AUG2005  161300000000
+    8  Hurricane Irene    Category 1 hurricane made landfall over coastal NC and moved northward along the Mid-Atlantic Coast causing torrential rainfall and flooding.                    26AUG2011   15100000000
+    9  Hurricane Ike      Category 2 hurricane makes landfall in Texas, causing considerable storm surge and significant wind and flooding damage.                                         12SEP2008   35100000000
+   10  Hurricane Rita     Category 3 hurricane hits the Texas-Louisiana border coastal region, creating significant storm surge and wind damage.                                           20SEP2005   23900000000
+

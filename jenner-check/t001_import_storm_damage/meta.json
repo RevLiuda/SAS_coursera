@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_import_storm_damage",
+  "source_file": "Importing a Comma-Delimited (CSV) File.sas",
+  "source_blob_sha": "77612560f1eed6644713f9f67aee8880de380679",
+  "source_commit": "ebc85b87af2569a64087e94e5854625e7f09dbd5",
+  "notes": "Adapted the completed storm_damage.csv PROC IMPORT + PROC CONTENTS + PROC PRINT exercise. The shipped runner uploads only script text (autoexec.sas + script.sas), never data files, so the DBMS=CSV PROC IMPORT reading a disk path was replaced with a DATA step reading 10 rows of the repo's own data/storm_damage.csv (Event,Date,Summary,Cost columns, real values) inline via DATALINES; PROC CONTENTS and PROC PRINT are unchanged."
+}

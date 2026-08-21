@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_np_summary_stats",
+  "source_file": "proc means freq univariate",
+  "source_blob_sha": "779ce949df2657980efce742342e615a817c1a7c",
+  "source_commit": "ebc85b87af2569a64087e94e5854625e7f09dbd5",
+  "notes": "PROC PRINT/MEANS/UNIVARIATE/FREQ steps against PG1.NP_SUMMARY (accessed via LIBNAME to local disk) rewritten to run against a small mock NP_SUMMARY dataset built inline with datalines, matching the real NP_SUMMARY column layout (Reg, Type, ParkName, DayVisits, TentCampers, RVCampers, Acres) referenced by the SAS Institute course-setup script data/pg1v2.sas (not the repo owner's own code, consulted read-only for schema)."
+}
